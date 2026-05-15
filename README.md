@@ -2,6 +2,7 @@
 
 Solving problems with software in Tartu, Estonia.
 Most experience solving problems with Java stack, React, K8s.
+
 ---
 
 **Outside of code**
